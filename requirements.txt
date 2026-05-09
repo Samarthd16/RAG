@@ -1,0 +1,11 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+pymupdf
+
+
+# embedding
+sentence-transformers
+faiss-cpu
+chromadb
